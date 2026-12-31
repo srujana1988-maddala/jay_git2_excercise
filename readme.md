@@ -1,0 +1,1 @@
+This is my git2 excercise - fist file created.
